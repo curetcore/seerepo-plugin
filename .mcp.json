@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seerepo": {
+      "type": "http",
+      "url": "https://seerepo.com/api/mcp"
+    }
+  }
+}

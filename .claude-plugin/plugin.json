@@ -1,0 +1,13 @@
+{
+  "name": "seerepo",
+  "description": "Your coding agent asks SeeRepo before it touches your repo: what each part does, what breaks if a file changes, and what to fix first.",
+  "version": "1.0.0",
+  "author": { "name": "SeeRepo", "url": "https://seerepo.com" },
+  "license": "MIT",
+  "homepage": "https://seerepo.com",
+  "repository": "https://github.com/curetcore/seerepo-plugin",
+  "keywords": ["codebase", "map", "impact", "code-health", "mcp"],
+  "documentationUrl": "https://seerepo.com/docs/mcp",
+  "privacyPolicyUrl": "https://seerepo.com/privacy-policy",
+  "termsOfServiceUrl": "https://seerepo.com/tos"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "seerepo",
+  "description": "SeeRepo's plugin for Claude Code: the map of your repo, inside your agent.",
+  "owner": {
+    "name": "SeeRepo",
+    "url": "https://seerepo.com"
+  },
+  "plugins": [
+    {
+      "name": "seerepo",
+      "source": "./",
+      "description": "Your coding agent asks SeeRepo before it touches your repo: what each part does, what breaks if a file changes, and what to fix first."
+    }
+  ]
+}
