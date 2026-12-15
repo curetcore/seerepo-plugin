@@ -10,7 +10,7 @@ What your agent gets, with the file and line behind each answer:
 - `impact`: every file that breaks if one file or export changes, before it changes.
 - `health`: what is worth fixing, in order, and whether you can ship.
 - `what_changed`: the commits since a date, in plain words.
-- `norte`: the project's plans and how far each one got.
+- `plans`: the project's plans and how far each one got.
 
 ## Install
 
