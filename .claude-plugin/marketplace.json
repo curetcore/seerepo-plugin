@@ -1,6 +1,6 @@
 {
   "name": "seerepo",
-  "description": "SeeRepo's plugin for Claude Code: the map of your repo, inside your agent.",
+  "description": "SeeRepo's plugin for Claude Code: the map of your repo, inside your agent, and diagrams of anything.",
   "owner": {
     "name": "SeeRepo",
     "url": "https://seerepo.com"
@@ -10,6 +10,20 @@
       "name": "seerepo",
       "source": "./",
       "description": "Your coding agent asks SeeRepo before it touches your repo: what each part does, what breaks if a file changes, and what to fix first."
+    },
+    {
+      "name": "diagram-design",
+      "source": {
+        "source": "github",
+        "repo": "cathrynlavery/diagram-design"
+      },
+      "description": "Diagrams of any topic, not only your repo, as self-contained HTML and SVG with diagram-design's rules: architecture, flowcharts, sequence, ER, timelines and more. By Cathryn Lavery, MIT.",
+      "author": {
+        "name": "Cathryn Lavery",
+        "url": "https://github.com/cathrynlavery"
+      },
+      "homepage": "https://diagramdesign.dev",
+      "license": "MIT"
     }
   ]
 }

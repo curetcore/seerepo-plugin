@@ -22,6 +22,18 @@ What your agent gets, with the file and line behind each answer:
 Then run `/mcp`, pick `seerepo` and sign in with GitHub in the browser. You need a SeeRepo plan and your repo connected at
 [seerepo.com](https://seerepo.com).
 
+## Diagrams of anything
+
+The same marketplace carries [diagram-design](https://github.com/cathrynlavery/diagram-design) by Cathryn Lavery (MIT), for
+diagrams of any topic, not only your repo, as self-contained HTML and SVG:
+
+```
+/plugin install diagram-design@seerepo
+```
+
+It installs from its own repo and stays up to date there. It isn't part of SeeRepo: its license, its author and its updates are
+its own.
+
 ## What's inside
 
 - `.mcp.json`: the remote MCP server, `https://seerepo.com/api/mcp`, with OAuth. The same server as the SeeRepo connector in
@@ -39,4 +51,4 @@ about SeeRepo, with a file and line; never code and never the conversation, and 
 
 ## License
 
-The files of this plugin are MIT. SeeRepo itself is a paid service, under its [terms](https://seerepo.com/tos).
+The files of this plugin are MIT. diagram-design is MIT, © 2025 Cathryn Lavery, and its notice travels with it. SeeRepo itself is a paid service, under its [terms](https://seerepo.com/tos).
